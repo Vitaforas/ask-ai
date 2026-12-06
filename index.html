@@ -544,7 +544,7 @@
     /* --- Wer hat dich gebaut? --- */
     {
       re: /(wer hat dich (gemacht|erstellt|programmiert|gebaut)|wie funktionierst du|womit bist du (gemacht|gebaut)|was ist dein code|wie bist du gebaut)/,
-      reply: () => 'Ich bestehe aus einer einzigen HTML-Datei mit CSS und JavaScript. Meine „Intelligenz“ sind Regeln, eine kleine Wissensdatenbank und ein Rechner. Alles läuft offline in deinem Browser. 🧩'
+      reply: () => 'Ich bestehe aus einer einzigen HTML-Datei von vitaforas.de mit CSS und JavaScript. Meine „Intelligenz“ sind Regeln, eine kleine Wissensdatenbank und ein Rechner. Alles läuft offline in deinem Browser. 🧩'
     },
     /* --- Gefühle / Zuhören --- */
     {
@@ -619,7 +619,7 @@
         return pick([
           'Hallo' + anrede + '! 👋 Schön, dass du da bist. Wie kann ich helfen?',
           'Hi' + anrede + '! 😊 Frag mich nach der Uhrzeit, einem Witz oder einer Rechnung.',
-          'Hallo' + anrede + '! Ich bin Nova. Was kann ich für dich tun?'
+          'Hallo' + anrede + '! Ich bin ASK!Ai. Was kann ich für dich tun?'
         ]);
       }
     }
@@ -665,7 +665,7 @@
       persist();
       return pick([
         'Freut mich, **' + name + '**! 😊 Ich merke mir deinen Namen.',
-        'Hallo **' + name + '**, schön dich kennenzulernen! Ich heiße Nova.',
+        'Hallo **' + name + '**, schön dich kennenzulernen! Ich heiße ASK!Ai.',
         'Notiert: Du heißt **' + name + '**. Wie kann ich dir helfen?'
       ]);
     }
@@ -850,7 +850,7 @@
       scrollDown();
     } else {
       addMessage('bot',
-        'Hallo! 👋 Ich bin **Nova**, deine kleine KI direkt im Browser.\n\n' +
+        'Hallo! 👋 Ich bin **ASK!Ai**, deine kleine KI direkt im Browser.\n\n' +
         'Ich kann **rechnen**, die **Uhrzeit** sagen, **Witze** erzählen und ein bisschen plaudern. ' +
         'Schreib einfach los – oder tippe „Hilfe“.',
         false);
